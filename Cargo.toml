@@ -50,6 +50,9 @@ members = [
     "tests/metadata/camerasxml_parser",
 ]
 
+
+
+
 [workspace.dependencies]
 rawspeed-bitstream-bitstream-decoder = { path = "src/bitstream/bitstream/decoder" }
 rawspeed-bitstream-bitstream-encoder = { path = "src/bitstream/bitstream/encoder" }
